@@ -1,4 +1,4 @@
-You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/darii-denis/django-simple-project/blob/master/simple_project/settings.py#L21)
+You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/darii-denis/django-simple-project/blob/master/simple_project/settings.py#L23)
 
 Put this code in your settings.py:
 ```python
@@ -14,4 +14,4 @@ EMAIL_SUBJECT_PREFIX = '[Simple Project] ' # personalize this prefix
 SEND_BROKEN_LINK_EMAILS = False
 # END email configuration #
 ```
-You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/darii-denis/django-simple-project/blob/master/simple_project/settings.py#L21)
+You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/darii-denis/django-simple-project/blob/master/simple_project/settings.py#L23)
