@@ -1,5 +1,6 @@
 You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/darii-denis/django-simple-project/blob/master/simple_project/settings.py#L21)
-put this code in your settings.py:
+
+Put this code in your settings.py:
 ```python
 # START email configuration #
 EMAIL_USE_TLS = True
