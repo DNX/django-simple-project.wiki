@@ -15,4 +15,4 @@ admin.site.register(Message, MessageAdmin)
 ```
 
 Restart your server and go in your admin to see the changes.
-> Don't forget to enable the admin first as explained here: [Enable django admin][Enable-django-admin]
+> Don't forget to enable the admin first as explained here: [Enable django admin](https://github.com/darii-denis/django-simple-project/wiki/Enable-django-admin)
