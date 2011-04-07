@@ -1,4 +1,4 @@
-You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/darii-denis/django-simple-project/blob/master/simple_project/settings.py#L35)
+You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/DNX/django-simple-project/blob/master/simple_project/settings.py#L35)
 
 Put this code in your settings.py:
 ```python
@@ -15,4 +15,4 @@ DATABASES = {
 ```
 > Don't forget to create **db/** folder in your project root and to give to it and to database file **write permission**
 
-You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/darii-denis/django-simple-project/blob/master/simple_project/settings.py#L35)
+You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/DNX/django-simple-project/blob/master/simple_project/settings.py#L35)
