@@ -1,9 +1,9 @@
-You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/darii-denis/django-simple-project/)
+You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/DNX/django-simple-project/)
 
 All needed modifications you can find in this commit: 
-[d333e1a...](https://github.com/darii-denis/django-simple-project/commit/d333e1a6eb344c7be35e67dcec42e200442c84b7#L0R0)
+[d333e1a...](https://github.com/DNX/django-simple-project/commit/d333e1a6eb344c7be35e67dcec42e200442c84b7#L0R0)
 
-* add [index.html](https://github.com/darii-denis/django-simple-project/blob/d333e1a6eb344c7be35e67dcec42e200442c84b7/simple_project/apps/core/templates/index.html) file in your templates folder and put in it this content:
+* add [index.html](https://github.com/DNX/django-simple-project/blob/d333e1a6eb344c7be35e67dcec42e200442c84b7/simple_project/apps/core/templates/index.html) file in your templates folder and put in it this content:
 
 ```html
 <!doctype html>
@@ -17,7 +17,7 @@ All needed modifications you can find in this commit:
 </html>
 ```
 
-* modify [views.py](https://github.com/darii-denis/django-simple-project/blob/d333e1a6eb344c7be35e67dcec42e200442c84b7/simple_project/apps/core/views.py) file in your application in order to have this content:
+* modify [views.py](https://github.com/DNX/django-simple-project/blob/d333e1a6eb344c7be35e67dcec42e200442c84b7/simple_project/apps/core/views.py) file in your application in order to have this content:
 
 ```python
 from django.shortcuts import render_to_response
@@ -28,13 +28,13 @@ def index(request):
     })
 ```
 
-* Don't forget to add a rule in [urls.py](https://github.com/darii-denis/django-simple-project/blob/d333e1a6eb344c7be35e67dcec42e200442c84b7/simple_project/urls.py#L17) of your project:
+* Don't forget to add a rule in [urls.py](https://github.com/DNX/django-simple-project/blob/d333e1a6eb344c7be35e67dcec42e200442c84b7/simple_project/urls.py#L17) of your project:
 
 ```python
 (r'^$', "core.views.index"),
 ```
 
-You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/darii-denis/django-simple-project/)
+You can find this piece of code in real project here: [simple_project/settings.py](https://github.com/DNX/django-simple-project/)
 
 All needed modifications you can find in this commit: 
-[d333e1a...](https://github.com/darii-denis/django-simple-project/commit/d333e1a6eb344c7be35e67dcec42e200442c84b7#L0R0)
+[d333e1a...](https://github.com/DNX/django-simple-project/commit/d333e1a6eb344c7be35e67dcec42e200442c84b7#L0R0)
