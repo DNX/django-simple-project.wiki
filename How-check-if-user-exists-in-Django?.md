@@ -7,7 +7,7 @@ Put this code in your _.py_ file:
 ```python
 from django.contrib.auth.models import User
 def username_present(username):
-    if User.objects.filter(username=username).count():
+    if User.objects.filter(username=username).exists():
         return True
     
     return False
